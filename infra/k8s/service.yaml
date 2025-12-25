@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: trusting-parvati-716d73e4c3-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: trusting-parvati-716d73e4c3
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
